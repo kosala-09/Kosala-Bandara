@@ -1,10 +1,27 @@
 # Hi 👋, I'm Kosala Bandara
 
-### EEE undergraduate at the University of Peradeniya
+### Electrical & Electronic Engineering Undergraduate
+
+I'm an undergraduate student at the University of Peradeniya, interested in developing practical engineering solutions by combining electronics, embedded systems, and intelligent technologies.
 
 - 📫 How to reach me **123ksandaruwan@gmail.com**
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=kosala-09&" alt="kosala-09" /></p>
+
+## 🔧 Technical Interests
+- Embedded Systems & Microcontrollers
+- Robotics & Automation
+- PCB Design & Electronics
+- Internet of Things (IoT)
+- Artificial Intelligence & Machine Learning
+- Signal Processing
+
+## 💻 Technologies & Tools
+- Programming: C, C++, Python
+- Hardware: Arduino, ESP32, STM32
+- PCB Design: KiCad, EasyEDA
+- Simulation: LTspice, MATLAB
+- Tools: Git, GitHub
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
